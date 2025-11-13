@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Cucumber Test Suite" verbose="1" parallel="tests" thread-count="2">
+    <!-- Register your ITestListener implementation -->
+    <!-- Define the test block -->
+    <test name="Cucumber Tests">
+        <classes>
+            <!-- Your Cucumber TestNG runner class -->
+            <class name="runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>
